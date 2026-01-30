@@ -1,0 +1,10 @@
+export { default as Header } from './Header';
+export { default as Hero } from './Hero';
+export { default as WhyChooseUs } from './WhyChooseUs';
+export { default as ImageGallery } from './ImageGallery';
+export { default as AboutUs } from './AboutUs';
+export { default as Projects } from './Projects';
+export { default as Clients } from './Clients';
+export { default as Contact } from './Contact';
+export { default as Newsletter } from './Newsletter';
+export { default as Footer } from './Footer';
